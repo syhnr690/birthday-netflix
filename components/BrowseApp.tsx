@@ -73,7 +73,7 @@ export default function BrowseApp({ content, assets }: { content: SiteContent; a
 
   return (
     <MediaProvider missing={assets.missing} versions={assets.versions}>
-      <div id="top" className="min-h-screen overflow-x-hidden bg-[#141414] text-white">
+      <div id="top" className="min-h-dvh overflow-x-hidden bg-[#141414] text-white">
         <Navbar
           brandName={site.brandName}
           profile={profile}

@@ -195,7 +195,7 @@ function RankedCard({
       onClick={() => onSelect(title)}
       onMouseEnter={() => onHover?.(title)}
       onFocus={() => onHover?.(title)}
-      className="group/card relative ml-[8vw] shrink-0 snap-start rounded-md outline-none ring-white transition duration-300 ease-out hover:z-10 hover:scale-[1.06] focus-visible:ring-2 sm:ml-[4.5vw] md:ml-[3.5vw] lg:ml-[3vw]"
+      className="group/card relative ml-[8vw] scroll-ml-[8vw] shrink-0 snap-start rounded-md outline-none ring-white transition duration-300 ease-out hover:z-10 hover:scale-[1.06] focus-visible:ring-2 sm:ml-[4.5vw] sm:scroll-ml-[4.5vw] md:ml-[3.5vw] md:scroll-ml-[3.5vw] lg:ml-[3vw] lg:scroll-ml-[3vw]"
       aria-label={`#${rank} ${title.title}`}
     >
       <span className="relative block aspect-[2/3] w-[31vw] overflow-hidden rounded-md bg-zinc-900 sm:w-[22vw] md:w-[17vw] lg:w-[13.5vw]">

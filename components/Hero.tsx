@@ -50,7 +50,7 @@ export default function Hero({
   }, [showTrailer]);
 
   return (
-    <section className="relative h-[78vh] min-h-[480px] w-full overflow-hidden sm:h-[92vh]">
+    <section className="relative h-[78dvh] min-h-[480px] w-full overflow-hidden sm:h-[92dvh]">
       <div className="absolute inset-0">
         <SmartImage
           src={image}

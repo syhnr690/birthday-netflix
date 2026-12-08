@@ -55,8 +55,12 @@ export default function Lightbox({
         className="flex min-h-0 flex-1 items-center justify-center px-4 sm:px-20"
         onMouseDown={(e) => e.target === e.currentTarget && onClose()}
       >
-        {/* Portrait (3:4) card: as tall as the space allows, never wider than the screen. */}
-        <div className="relative aspect-[3/4] h-full max-w-full overflow-hidden rounded-lg bg-zinc-900 shadow-2xl">
+        {/* Portrait (3:4) card that always keeps its shape, on phones and desktop. */}
+        <div
+          className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-zinc-900 shadow-2xl"
+          // Width = whichever is smaller: the screen width, or what the available height allows at 3:4.
+          style={{ maxWidth: "min(100%, calc((100dvh - 10rem) * 0.75))" }}
+        >
           <SmartImage
             key={m.src}
             src={m.src}
